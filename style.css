@@ -1,0 +1,61 @@
+body {
+  background: #121417;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: #1f2630;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+  color: #fff;
+}
+
+.ratings {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.ratings button {
+  background: #2c3440;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.ratings button:hover {
+  background: #fc7614;
+}
+
+.ratings button.active {
+  background: #fc7614;
+}
+
+.submit {
+  width: 100%;
+  background: #fc7614;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit:hover {
+  background: #fff;
+  color: #fc7614;
+}
